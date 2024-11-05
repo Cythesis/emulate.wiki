@@ -11,6 +11,7 @@
 
 Drag and drop the robot files into Emulate3D. Go through dialog options until all parts are imported.
 
+
 ### Align the Robot Arm
 
 ![](https://i.imgur.com/Nf9Yf0t.png)
