@@ -4,13 +4,11 @@
 
 ### Import the Robot CAD Model
 
-<pre>
-
-</pre>
+<br><br>
 <p align="center">
   <img width="700" src="https://i.imgur.com/OAUX68R.png">
 </p>
-
+<br><br>
 
 Drag and drop the robot files into Emulate3D. Go through dialog options until all parts are imported.
 
