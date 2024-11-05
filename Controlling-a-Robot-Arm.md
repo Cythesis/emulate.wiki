@@ -4,7 +4,7 @@
 
 ### Import the Robot CAD Model
 
-<p style="align: center; padding-top: 20px; padding-bottom: 20px;">
+<p align="center" style="align: center; padding-top: 20px; padding-bottom: 20px;">
     <img src="https://i.imgur.com/OAUX68R.png" alt="Image Description" width="850">
 </p>
 
