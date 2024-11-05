@@ -16,6 +16,7 @@ Drag and drop the robot files into Emulate3D. Go through dialog options until al
 </p>
 Highlight all the links in the [Hierarchy] tab. In [Properties] tab, set the World Location to 0,0,0. 
 <br><br>
+
 ### Create the Hierachy
 <p align="center" style="text-align: center; padding-top: 20px; padding-bottom: 20px;">
     <img src="https://i.imgur.com/cTPaxBL.png" alt="Image Description" width="850">
