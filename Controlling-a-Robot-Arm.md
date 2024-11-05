@@ -21,4 +21,4 @@ Highlight all the links in the [Hierarchy] tab. In [Properties] tab, set the Wor
 <p align="center" style="text-align: center; padding-top: 20px; padding-bottom: 20px;">
     <img src="https://i.imgur.com/cTPaxBL.png" alt="Image Description" width="850">
 </p>
-In the [Hierarchy] tab, drag the robot links into the base link, creating a robot hierachy. 
+In the [Hierarchy] tab, drag the robot links into the base link, creating a robot hierachy. Rename the links accordingly.
