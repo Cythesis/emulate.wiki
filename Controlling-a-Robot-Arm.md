@@ -5,9 +5,8 @@
 ### Import the Robot CAD Model
 
 <p align="center">
-  <img width="460" height="300" src="https://picsum.photos/460/300">
+  <img width="460" src="https://i.imgur.com/OAUX68R.png">
 </p>
-![Image](https://i.imgur.com/OAUX68R.png)
 
 Drag and drop the robot files into Emulate3D. Go through dialog options until all parts are imported.
 
