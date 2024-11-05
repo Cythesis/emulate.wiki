@@ -3,7 +3,6 @@
 ## Importing and Preparing a Robot Model Walkthrough
 
 ### Import the Robot CAD Model
-
 <br><br>
 <p align="center">
   <img width="850" src="https://i.imgur.com/OAUX68R.png">
