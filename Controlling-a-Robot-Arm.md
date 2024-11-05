@@ -4,6 +4,6 @@
 
 ### Import the Robot CAD Model
 
-![](blob:https://appliedrobotics-my.sharepoint.com/4abde525-8823-45e5-8560-f7c8b90e34ca)
+![](https://appliedrobotics-my.sharepoint.com/personal/davidd_appliedrobotics_com_au/_layouts/15/embed.aspx?UniqueId=a3f86795-26ce-4e80-b95c-51e17a5665a7)
 
 Drag and drop the robot files into Emulate3D. Go through dialog options until all parts are imported.
