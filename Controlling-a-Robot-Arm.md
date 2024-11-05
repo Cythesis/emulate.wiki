@@ -2,18 +2,10 @@
 
 ## Importing and Preparing a Robot Model Walkthrough
 
-### Import the Robot CAD Model
-<br><br>
-<p align="center">
-  <img width="850" src="https://i.imgur.com/OAUX68R.png">
-</p>
-<br><br>
+1. Import the Robot CAD Model
 
 Drag and drop the robot files into Emulate3D. Go through dialog options until all parts are imported.
 
-
-### Align the Robot Arm
-
-![](https://i.imgur.com/Nf9Yf0t.png)
+2. Align the Robot Arm
 
 Highlight all the links in the [Hierarchy] tab. In [Properties] tab, set the World Location to 0,0,0. 
