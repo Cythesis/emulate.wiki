@@ -6,7 +6,7 @@
 
 <br><br>
 <p align="center">
-  <img width="700" src="https://i.imgur.com/OAUX68R.png">
+  <img width="800" src="https://i.imgur.com/OAUX68R.png">
 </p>
 <br><br>
 
